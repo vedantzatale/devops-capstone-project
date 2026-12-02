@@ -1,4 +1,6 @@
-# DevOps Capstone Template
+# devops-capstone-project
+
+This is the DevOps Capstone Project: a Customer Accounts microservice built with Python Flask. It provides a REST API to create, read, update, delete, and list customer accounts, with CI/CD using GitHub Actions, Docker, Kubernetes, and Tekton.
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python 3.9](https://img.shields.io/badge/Python-3.9-green.svg)](https://shields.io/)
